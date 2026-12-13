@@ -1,5 +1,7 @@
 # isdnvideogw
 
+⚠️ ATTENTION: Built with AI
+
 Stream live video and local media to ISDN videophones and ordinary ISDN
 telephones. The dialed number selects the media source. FFmpeg runs once
 per active destination number, so callers to the same number share a stream.
