@@ -1,0 +1,25 @@
+# Local configuration and credentials
+gateway.ini
+*.local.ini
+.env
+.env.*
+.aws/
+.agents/
+.codex/
+
+# Build and test output
+*.so
+*.o
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Logs, media and bearer captures
+*.log
+demo-output/
+*.bin
+*.alaw
+*.h261
+*.pcap
+*.pcapng

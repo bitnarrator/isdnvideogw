@@ -1,0 +1,10 @@
+[line]
+interface = 0
+port = 0
+channels = 2
+max_calls = 30
+reverse_bits = false
+debug = false
+
+[streams]
+1222 = test:440
